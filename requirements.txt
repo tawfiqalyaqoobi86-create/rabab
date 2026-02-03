@@ -1,0 +1,6 @@
+streamlit
+pandas
+openpyxl
+cryptography
+Pillow
+xlsxwriter
